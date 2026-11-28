@@ -1,4 +1,5 @@
 # Thermal eta-pair order: replay supplement
+Research record: [Thermal eta-pair order at exact half filling with on-site repulsion](https://supermatics.io/research/koma-onsite).
 
 Davis Rens, SuperMatics Inc. ([ORCID](https://orcid.org/0000-0001-5839-5197)).
 
