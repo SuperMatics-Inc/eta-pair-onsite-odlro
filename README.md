@@ -16,3 +16,11 @@ With the toolchain in `replay/lean-toolchain`, `lake exe cache get` followed by 
 The replay code and Lean source are licensed under Apache-2.0. The paper is distributed separately. The source snapshot is from manuscript commit `2ee80e803f`.
 
 AI agents contributed proofs, certificates, code, Lean sources and manuscript drafts and edits under the author's direction and review.
+
+## How to cite
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24364883.svg)](https://doi.org/10.5281/zenodo.24364883)
+
+For citation, see the associated Zenodo records: [Thermal eta-pair order at exact half filling with on-site repulsion](https://doi.org/10.5281/zenodo.24364883); [Supplement to Thermal eta-pair order at exact half filling with on-site repulsion](https://doi.org/10.5281/zenodo.24364885).
+
+See [CITATION.cff](CITATION.cff) for citation metadata.
