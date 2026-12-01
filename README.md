@@ -13,7 +13,7 @@ The paper proves positive-temperature staggered on-site $\eta$-pair off-diagonal
 
 | Result | Condition | Status | Source |
 | --- | --- | --- | --- |
-| Staggered pair ODLRO ($m_\Lambda^2 \ge 3/1000$, $P^*P$ eigenvalue $\ge 3N/2000$) | $d\ge 3$, $g>0$, $0\le v/g,\lambda/(dg)\le 10^{-4}$, $k/g\le 10^{-4}$, $\beta dg\ge 10^4$, $L\ge L_0(d)$ | **proved** | Preprint Theorem 1 |
+| Staggered pair ODLRO ($m_\Lambda^2 \ge 3/1000$, $P^*P$ top eigenvalue $\ge (3/2000)N - 1/2$, $\liminf \lambda_{\max}/N \ge 3/2000$) | $d\ge 3$, $g>0$, $0\le v/g,\lambda/(dg)\le 10^{-4}$, $k/g\le 10^{-4}$, $\beta dg\ge 10^4$, $L\ge L_0(d)$ | **proved** | Preprint Theorem 1 |
 | Projected Gaussian domination ($\mathcal Z_\Pi(h) \le \mathcal Z_\Pi(0)$) | $\Pi \in \{\mathbf{1}_{Q=0}, 1\}$, $\beta>0$, $g>0$, $v\ge 0$, real $\lambda,\kappa_j$ | **proved** | Preprint Lemma 2 |
 | One-sided spectral bound ($G \le B + \frac{1}{2}\sqrt{\beta B c_+}$, $c_- \le 6B/\beta$) | Hermitian $A$ with one-side projected weights $w_m$ | **proved** | Preprint Lemma 3 |
 | Exact 256-term random-walk sum $< 49/100$ & $\mathcal I_d^2 < 0.489$ | $d\ge 3$, exact integer counts + analytic tail | **certified / proved** | `replay/certify_integral.py` & Appendix E |
